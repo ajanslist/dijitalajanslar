@@ -37,6 +37,9 @@ Türkiye'deki dijital pazarlama ekosistemine ilişkin soru-cevap ve bilgi kartla
 └── docs/
     ├── DATA_DICTIONARY.md
     └── CONTRIBUTING.md
+    └── ajans-brief-sablonu.md
+    └── teklif-karsilastirma-tablosu.md
+    
 ```
 
 Bu ilk teslimatta veri dosyaları kök klasörde de sunulabilir. Dosyaları yukarıdaki yapıya taşırken JSONL içeriğini değiştirmek gerekmez.
